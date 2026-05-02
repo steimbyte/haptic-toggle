@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.haptictoggle.app-merged_res-20:/drawable_ic_tile.xml.flat",
+        "source": "com.haptictoggle.app-main-22:/drawable/ic_tile.xml"
+    },
+    {
+        "merged": "com.haptictoggle.app-merged_res-20:/drawable_ic_launcher.xml.flat",
+        "source": "com.haptictoggle.app-main-22:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.haptictoggle.app-merged_res-20:/drawable_widget_bg.xml.flat",
+        "source": "com.haptictoggle.app-main-22:/drawable/widget_bg.xml"
+    },
+    {
+        "merged": "com.haptictoggle.app-merged_res-20:/xml_widget_info.xml.flat",
+        "source": "com.haptictoggle.app-main-22:/xml/widget_info.xml"
+    },
+    {
+        "merged": "com.haptictoggle.app-merged_res-20:/layout_activity_main.xml.flat",
+        "source": "com.haptictoggle.app-main-22:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.haptictoggle.app-merged_res-20:/layout_widget_layout.xml.flat",
+        "source": "com.haptictoggle.app-main-22:/layout/widget_layout.xml"
+    }
+]

@@ -1,0 +1,11 @@
+R_DEF: Internal format may change without notice
+local
+color primary
+drawable ic_launcher
+drawable ic_tile
+drawable widget_bg
+id widget_button
+layout activity_main
+layout widget_layout
+string app_name
+xml widget_info
